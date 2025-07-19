@@ -6,11 +6,18 @@ import tseslint from 'typescript-eslint';
 import reactX from 'eslint-plugin-react-x';
 import reactDom from 'eslint-plugin-react-dom';
 import eslintPluginPrettier from 'eslint-plugin-prettier';
+import jsxA11y from 'eslint-plugin-jsx-a11y';
 
 export default tseslint.config(
   { ignores: ['dist'] },
   {
-    extends: [js.configs.recommended, ...tseslint.configs.recommended, 'react', 'prettier'],
+    extends: [
+      js.configs.recommended,
+      ...tseslint.configs.recommended,
+      'react',
+      'prettier',
+      'plugin:jsx-a11y/recommended',
+    ],
     files: ['**/*.{ts,tsx}'],
     languageOptions: {
       ecmaVersion: 2020,
@@ -22,6 +29,7 @@ export default tseslint.config(
       'react-x': reactX,
       'react-dom': reactDom,
       'eslintPluginPrettier': eslintPluginPrettier,
+      'jsx-a11y': jsxA11y,
     },
     rules: {
       'prettier/prettier': 'error',
