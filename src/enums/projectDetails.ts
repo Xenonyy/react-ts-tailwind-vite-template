@@ -1,6 +1,7 @@
-export const ProjectDetails = {
+export const projectDetails = {
+  author: 'Gonda Armand',
   name: 'Project Name',
   description: 'Project Description',
-  version: 'Project Version',
+  version: '0.1.0',
   year: '2025',
 };
